@@ -39,14 +39,13 @@ interface Profile {
 export class HomeComponent {
   readonly hero = {
     name: 'Nikhil Jose',
-    role: 'Senior Flutter / Dart Mobile Developer',
+    role: 'Senior Software Developer',
     summary:
-      'Senior Flutter / Dart Mobile Developer with 5+ years of experience designing, developing, and maintaining cross-platform Android and iOS applications. Proficient in Flutter widgets, reusable UI components, BLoC state management, Clean Architecture, REST API integration, and Firebase. Experienced in third-party SDK integration, real-time communication, offline-first applications, debugging, unit testing, and performance optimization. Skilled in Git, CI/CD pipelines, and delivering high-quality production mobile applications.',
+      'Senior Software Developer with 5+ years of experience in designing and delivering production-grade mobile and software applications. Strong expertise in Flutter, Dart, mobile architecture, native Android integration, and performance optimization. Hands-on backend development experience with Java, Spring Boot, RESTful APIs, microservices, and database integration.',
     location: 'Bengaluru, Karnataka, India',
     email: 'nikhiljose47@gmail.com',
     phone: '+91 8848386668',
-    resume:
-      'https://drive.google.com/file/d/15ASUpbB_o9jLgMEx5OpCRg4ICyKWa7Po/view?usp=sharing'
+    resume: 'nikhil_jose_resume.pdf'
   };
 
   readonly stats = [
@@ -58,29 +57,29 @@ export class HomeComponent {
 
   readonly experience: Experience[] = [
     {
-      role: 'Sr. Mobile Application Developer',
+      role: 'Sr. Software Developer',
       company: 'Ekfrazo Technologies',
       client: 'eGov',
       location: 'Bengaluru, India',
-      period: 'May 2026 – Present',
+      period: 'May 2026 – Dec 2026',
       points: [
-        'Contributed to the development and maintenance of an in-progress Flutter mobile application, resolving critical implementation challenges and supporting successful project delivery.',
-        'Implemented SQLite-based local storage, caching, and offline-first synchronization to ensure reliable functionality under limited network connectivity.',
-        'Developed reusable, configuration-driven Flutter UI components using JSON-based configurations and BLoC state management to support dynamic campaign workflows.',
-        'Integrated REST APIs with backend microservices, implementing authentication, asynchronous data handling, and error management; supported CI/CD deployments using Docker, Kubernetes, and GCP.'
+        'Played a key role in completing and delivering a Flutter application for Android and iOS, managing iOS build configurations, CocoaPods dependencies, and code signing using Xcode.',
+        'Implemented SQLite-based local storage, caching, and offline-first synchronization to support additional business requirements and ensure reliable application functionality under limited network connectivity.',
+        'Developed reusable, JSON-driven Flutter UI components using BLoC and Clean Architecture, integrating secure JWT authentication and asynchronous API workflows.',
+        'Developed and maintained Java Spring Boot REST APIs within a microservices architecture, implementing exception handling, API integration, and supporting containerized cloud deployments.'
       ]
     },
     {
       role: 'Sr. Software Developer',
-      company: 'CitiusTech Healthcare Technology Pvt Ltd',
+      company: 'CitiusTech Healthcare Technologies',
       client: 'GE Healthcare',
       location: 'Bengaluru, India',
       period: 'Oct 2024 – Nov 2025',
       points: [
         'Developed cross-platform Android and iOS middleware supporting 5+ healthcare application features, including real-time patient monitoring, charts, and alarm notifications.',
-        'Built reusable application components using BLoC state management and reactive programming, improving application performance by approximately 30%.',
-        'Implemented real-time WebSocket communication and asynchronous data processing using MVVM architecture to deliver continuous patient data updates.',
-        'Performed debugging, unit testing, and integration testing while maintaining GitLab CI/CD pipelines to improve build reliability and release stability.'
+        'Developed reusable and performance-optimized Flutter components using BLoC, reactive programming, and SOLID principles, improving application performance by approximately 30%.',
+        'Implemented real-time patient monitoring using WebSockets, asynchronous data processing, and MVVM architecture, ensuring continuous data synchronization across mobile interfaces.',
+        'Performed debugging, unit testing, and integration testing while maintaining GitLab CI/CD pipelines to improve build reliability and application release stability.'
       ]
     },
     {
@@ -89,8 +88,6 @@ export class HomeComponent {
       location: 'Kochi, India',
       period: 'Dec 2020 – Nov 2021',
       points: [
-        'Developed and maintained Flutter/Dart application components using Clean Architecture, reusable modules, and Firebase integration.',
-        'Integrated RESTful APIs and JWT-based authentication, implementing JSON data handling, asynchronous communication, and structured error management.',
         'Integrated the Razorpay payment gateway as a third-party SDK to enable secure in-app payment workflows.',
         'Migrated existing Flutter application code to Dart null safety, improving type safety, maintainability, and SDK compatibility.'
       ]
@@ -101,10 +98,10 @@ export class HomeComponent {
       location: 'Bengaluru, India',
       period: 'Dec 2017 – Nov 2020',
       points: [
-        'Developed and released a production Flutter mobile application, achieving a 4.4+ Google Play Store rating and recognition as a top-five finalist in the Global Learning XPRIZE competition.',
-        'Designed reusable Flutter UI components and interactive features, including custom flood-fill rendering and geospatial maps using OpenStreetMap, markers, and interactive popups.',
-        'Integrated native Android functionality using Kotlin and Flutter plugins, enabling platform-specific features and third-party service integration.',
-        'Integrated Firebase Cloud Messaging (FCM) for learning reminders, Firebase Analytics to track lesson completion and engagement, and Crashlytics to identify and fix production crashes.'
+        'Developed and published a production Flutter mobile application, achieving a 4.4+ Google Play Store rating and recognition as a top-five finalist in the Global Learning XPRIZE competition.',
+        'Engineered interactive learning features using Flutter custom rendering, flood-fill algorithms, reusable components, and native Android integration through Kotlin and Flutter plugins.',
+        'Developed a responsive admin dashboard using React.js, implementing API-driven pages, dynamic form validation, reusable UI components, client-side routing, API caching, and error handling.',
+        'Integrated Firebase Cloud Messaging (FCM) for learning reminders, Firebase Analytics to track lesson completion and user engagement, and Crashlytics to identify and fix production crashes.'
       ]
     }
   ];
@@ -143,28 +140,24 @@ export class HomeComponent {
 
   readonly skills: SkillGroup[] = [
     {
-      label: 'Mobile Development',
-      items: ['Flutter', 'Dart', 'Android', 'iOS', 'Kotlin', 'Flutter Widgets', 'Reusable UI Components']
+      label: 'Programming',
+      items: ['Dart', 'Java', 'Kotlin', 'JavaScript', 'C++', 'Python']
+    },
+    {
+      label: 'Frameworks',
+      items: ['Flutter', 'Spring Boot', 'React', 'Node.js', 'Android', 'iOS']
     },
     {
       label: 'Architecture',
-      items: ['BLoC', 'Provider', 'Clean Architecture', 'MVVM', 'Repository Pattern', 'Dependency Injection', 'Reactive Programming']
+      items: ['Clean Architecture', 'MVVM', 'BLoC', 'SOLID', 'Microservices']
     },
     {
-      label: 'APIs & Data',
-      items: ['REST APIs', 'JSON', 'WebSockets', 'Firebase', 'SQLite', 'GraphQL', 'JWT Authentication']
+      label: 'Backend & Database',
+      items: ['REST APIs', 'WebSockets', 'JWT', 'PostgreSQL', 'SQLite', 'Firebase']
     },
     {
-      label: 'Integrations',
-      items: ['Razorpay Payment Gateway', 'OpenStreetMap', 'Native Android Plugins', 'Third-Party SDKs']
-    },
-    {
-      label: 'Testing & Tools',
-      items: ['Unit Testing', 'Integration Testing', 'Debugging', 'Performance Optimization', 'Git']
-    },
-    {
-      label: 'DevOps',
-      items: ['GitLab CI/CD', 'Docker', 'Kubernetes', 'Google Cloud Platform (GCP)']
+      label: 'Tools & DevOps',
+      items: ['Git', 'GitLab CI/CD', 'Docker', 'Kubernetes', 'App Store Connect', 'GCP', 'FCM', 'Crashlytics']
     }
   ];
 
@@ -179,6 +172,14 @@ export class HomeComponent {
       school: 'College of Engineering Kallooppara',
       period: '2013 – 2017'
     }
+  ];
+
+  readonly achievements = [
+    'Led development activities, conducted code reviews, and mentored developers to improve software quality and maintainability.',
+    'Contributed to a production learning application recognized as a top-five finalist in the Global Learning XPRIZE competition.',
+    'Independently developed, deployed, and maintained a production-grade school learning platform using Angular and Firebase, serving 20+ daily active users.',
+    'Solved 70+ problems on LeetCode, demonstrating strong algorithmic and problem-solving skills.',
+    'Designed and presented a deep learning-based hand gesture recognition system using physiological sensors.'
   ];
 
   readonly profiles: Profile[] = [

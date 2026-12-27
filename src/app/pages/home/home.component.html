@@ -6,9 +6,10 @@
       <a href="#work">Work</a>
       <a href="#skills">Skills</a>
       <a href="#education">Education</a>
+      <a href="#achievements">Achievements</a>
       <a href="#contact">Contact</a>
     </nav>
-    <a class="btn btn-primary btn-sm px-3" [href]="hero.resume" target="_blank" rel="noopener">
+    <a class="btn btn-primary btn-sm px-3" [href]="hero.resume" download="nikhil_jose_resume.pdf">
       <i class="bi bi-download me-1"></i>Resume
     </a>
   </div>
@@ -141,6 +142,18 @@
           </div>
         </div>
       }
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section id="achievements" class="block">
+    <h3 class="section-title">Leadership & Achievements</h3>
+    <div class="card-box">
+      <ul class="achievements">
+        @for (a of achievements; track a) {
+          <li>{{ a }}</li>
+        }
+      </ul>
     </div>
   </section>
 

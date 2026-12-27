@@ -1,59 +1,91 @@
-# MyPortfolio
+# Nikhil Jose – Portfolio
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.12.
+Personal portfolio of **Nikhil Jose**, a Senior Software Developer with 5+ years of experience in Flutter, Dart and native Android, plus backend development with Java and Spring Boot.
 
-## Development server
+**Live site**
 
-To start a local development server, run:
+- Cloudflare: https://portfolio.nikhiljose47.workers.dev/
+- GitHub Pages: https://nikhiljose47.github.io/my-portfolio/
 
-```bash
-ng serve
-```
+## About
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+A single-page, responsive site with these sections:
 
-## Code scaffolding
+- Introduction and key numbers
+- Professional experience
+- Featured work and other projects
+- Technical skills
+- Education
+- Leadership and achievements
+- Contact and profile links
+- Resume download (PDF)
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Tech stack
 
-```bash
-ng generate component component-name
-```
+- Angular 19 (standalone components) and TypeScript
+- Bootstrap 5 and Bootstrap Icons
+- SCSS
+- Hosted on Cloudflare Workers (static assets) and GitHub Pages
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Run locally
 
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+You need a Node.js version supported by Angular 19 (18.19+, 20.11+ or 22) and npm.
 
 ```bash
-ng test
+git clone https://github.com/nikhiljose47/my-portfolio.git
+cd my-portfolio
+npm install
+npm start
 ```
 
-## Running end-to-end tests
+Open http://localhost:4200/. The page reloads when you change a source file.
 
-For end-to-end (e2e) testing, run:
+## Update the content
+
+| What | Where |
+| --- | --- |
+| Text, experience, skills, projects, links | `src/app/pages/home/home.component.ts` |
+| Page layout | `src/app/pages/home/home.component.html` |
+| Page styles | `src/app/pages/home/home.component.scss` |
+| Global styles and colours | `src/styles.scss` |
+| Browser title and search description | `src/index.html` |
+| Resume PDF | `public/nikhil_jose_resume.pdf` |
+
+To update the resume, replace the PDF and keep the same file name. The page text is not read from the PDF, so update `home.component.ts` as well.
+
+## Build
 
 ```bash
-ng e2e
+npm run build
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+The output goes to `dist/my-portfolio/browser`.
 
-## Additional Resources
+## Deploy
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Pushing to `main` does not update the live sites. Commit and push your changes, then run the deploy command for each host.
+
+### Cloudflare
+
+Sign in once with `npx wrangler login`, then:
+
+```bash
+npm run deploy:cloudflare
+```
+
+This builds the site and uploads it to the `portfolio` worker set in `wrangler.jsonc`. To undo a bad deploy, run `npx wrangler rollback`.
+
+### GitHub Pages
+
+You need push access to this repository.
+
+```bash
+npm run deploy:github
+```
+
+This builds the site with the `/my-portfolio/` base path and pushes it to the `gh-pages` branch. The update can take a few minutes to appear.
+
+## Contact
+
+- GitHub: https://github.com/nikhiljose47
+- LinkedIn: https://www.linkedin.com/in/nikhiljose47/
