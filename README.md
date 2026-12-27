@@ -50,6 +50,7 @@ Open http://localhost:4200/. The page reloads when you change a source file.
 | Global styles and colours | `src/styles.scss` |
 | Browser title and search description | `src/index.html` |
 | Resume PDF | `public/nikhil_jose_resume.pdf` |
+| Browser tab icon | `public/favicon.svg` and `public/favicon.ico` |
 
 To update the resume, replace the PDF and keep the same file name. The page text is not read from the PDF, so update `home.component.ts` as well.
 
